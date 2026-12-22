@@ -1,0 +1,1 @@
+<!DOCTYPE html><html><head><title>Medical Diagnosis System</title></head><body><h1>Medical Diagnosis System</h1><a href="{% url 'add_patient' %}">Add Patient</a><ul>{% for p in patients %}<li>{{ p.name }} ({{ p.age }}) - {{ p.symptoms }} - <strong>{{ p.diagnosis }}</strong></li>{% empty %}<li>No patients yet.</li>{% endfor %}</ul></body></html>
